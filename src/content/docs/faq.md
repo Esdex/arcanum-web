@@ -24,13 +24,17 @@ Nothing can recover it. This is a fundamental property of the encryption, not a 
 
 There is no "forgot password" option and no backdoor. Keep a secure backup of your password.
 
-## Is the Pro version more secure than the free version?
+## Is the Play Store version different from the F-Droid version?
 
-No. All security features are identical across both versions. The Pro upgrade (available in the Play Store version) unlocks convenience features only — such as the ability to create more containers. The F-Droid version is fully free and has all features unlocked with no limitations.
+Not in what it does. Every version has every feature, all of them are free, and none has in-app purchases, ads or tracking.
+
+The Play Store version is signed with a different key from the F-Droid and GitHub versions, so it cannot be installed as an update over them, or they over it. To switch, back up your settings, uninstall, install the other version and restore the backup; you may then need to point the app at each vault file again.
+
+Before you uninstall, check where your vaults are. A vault in App Storage lives inside the app and is deleted with it, so move it out first with **Move to Internal Storage** in its settings. Vaults on your phone's shared storage, on a card or on a USB drive are files of their own and are not touched.
 
 ## Can I use Arcanum without the Play Store?
 
-Yes. Arcanum is available on F-Droid. The F-Droid version has no Play Billing, no tracking, and all features enabled for free. It is the recommended version for privacy-conscious users.
+Yes. Arcanum is on F-Droid and on GitHub. The F-Droid build is reproducible: F-Droid builds it from the source code itself and checks that the result matches the published release, so you do not have to take the build on trust.
 
 ## What is a PIM and should I use it?
 
