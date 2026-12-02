@@ -53,9 +53,11 @@ The handle only appears when there are at least three screens of pictures, and i
 
 ## Selecting
 
-A long press selects a photograph and turns the top bar into a count and a delete button. With the timeline showing, the circle beside a month or a day heading selects everything under it, and shows at a glance whether all, some or none of it is already selected.
+A long press selects a photograph and turns the top bar into a count with three buttons: **Copy**, **Move** and **Delete**. With the timeline showing, the circle beside a month or a day heading selects everything under it, and shows at a glance whether all, some or none of it is already selected.
 
-Deleting from here deletes from the vault. On a vault mounted read-only the button is greyed out.
+Copy and Move ask where to, with the same sheet the Files tab uses, so the place can be another folder or another open vault. The grid follows by itself: a moved picture is where it went, and a copy appears.
+
+Deleting from here deletes from the vault. On a vault mounted read-only, Move and Delete are greyed out.
 
 ## Opening one
 
@@ -74,7 +76,7 @@ Videos play in the viewer, with a full-screen button for the ones that are wider
 - **A lock** beside the seek bar stops the video from answering touches, so a stray finger cannot pause it, seek or swipe to the next file. Tap the screen, or press back, and an Unlock button appears.
 - **Swipe up or down** on the right of the video for the volume, on the left for the brightness. The brightness is the player's only, and it goes back to normal when you leave the video.
 - **Hold a finger** on the video to play it at twice the speed until you let go.
-- **The menu** sets a speed from 0.25x to 2x and loops the video. Both last until the video is closed.
+- **The menu** sets a speed from 0.25x to 2x and loops the video. The speed lasts until the video is closed. The loop stays as you left it, for the next video and the next time the app opens.
 
 Each of these has its own switch in **Settings, Video player**, and all of them start switched on.
 

@@ -67,7 +67,7 @@ Both are **off by default**. While external app access is on for a mounted vault
 
 - Biometric unlock is bound to a hardware-backed Keystore key and cannot be satisfied without a genuine match (see [How We Protect Your Data](/docs/security/)). It is convenient and, technically, not a weak point.
 - The trade-off is situational, not cryptographic: a fingerprint can be easier to compel than a memorized passphrase in some circumstances. Decide based on your threat model.
-- Enrolling a new fingerprint or face on the device invalidates the key; you will simply re-register on the next unlock.
+- Enrolling a new fingerprint or face on the device invalidates the key. Opening the app then needs the PIN, and **Settings, Security, Unlock with fingerprint** turns it on again. A vault needs its password.
 
 ## Keep Arcanum updated
 

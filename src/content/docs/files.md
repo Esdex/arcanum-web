@@ -20,9 +20,13 @@ A photo or a video opened from here is shown with the list it was opened from: s
 
 ## Adding files
 
-**Import files** opens the system picker and copies what you choose into the folder you are looking at. **Import folder** takes a whole folder with everything inside it, subfolders and all, and recreates it in the vault.
+**Import files** opens the system picker and copies what you choose into the folder you are looking at. **Import folder** takes a whole folder with everything inside it, subfolders and all, and recreates it in the vault. **Import from an app** offers the other apps on the phone that can hand out files, such as the gallery or a photos app, and takes several files at once.
 
-**Delete source files after import** is a switch on the import sheet. It removes the originals from where they came from, but only after the import has actually succeeded — a file that failed to write is never deleted from outside, and neither is anything from an import you stopped yourself.
+**Delete source files after import** is a switch on the import sheet. It removes the originals from where they came from, but only after the import has actually succeeded: a file that failed to write is never deleted from outside.
+
+With **Import files**, each original goes as soon as its own copy is in. A folder is deleted as a whole, so it goes only when everything in it came in. If one file was skipped, or could not be read, or you stopped the import, the folder stays where it was with everything still in it.
+
+Some apps and cloud drives do not let their files be deleted. The result then says how many originals are still there. **Import from an app** never deletes anything, whatever the switch says: what another app hands over is a copy to read.
 
 ### Taking a photo
 
@@ -63,7 +67,7 @@ If you do stop it:
 - files already imported stay in the vault
 - the file being written at that moment is discarded rather than left half-finished — it would look like a whole file otherwise
 - nothing else is started
-- nothing is removed from where it came from, including the source folder when **Delete source files after import** is on
+- nothing more is removed from where it came from. A source folder stays whole; with **Import files** and **Delete source files after import** on, the originals of the files already in the vault are gone by then
 
 The other operations cannot be stopped yet.
 

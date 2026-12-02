@@ -8,7 +8,7 @@ section: "Vault Management"
 
 Tapping a song in the Files tab opens Arcanum's music player. The track is read out of the mounted vault as it plays and decrypted only in memory, so nothing is written to the phone's storage along the way, and no other app is involved.
 
-The songs in the list you opened it from - the folder, or the results of a search - become the playlist, in the order the list shows them, and previous and next move through it, from the player and from the notification alike. Shuffle and repeat are just above the waveform. Music keeps playing while you browse the vault, and has a player of its own, separate from the one videos use; see [Photos and Videos](/docs/gallery/) for how the two share the speaker.
+The songs in the list you opened it from - the folder, or the results of a search - become the playlist, in the order the list shows them, and previous and next move through it, from the player and from the notification alike. Shuffle and repeat are just above the waveform, and repeat stays as you left it. Music keeps playing while you browse the vault, and has a player of its own, separate from the one videos use; see [Photos and Videos](/docs/gallery/) for how the two share the speaker.
 
 By default nothing about what is playing reaches the lock screen or the notification shade: no title, no artwork, no vault. **Settings, Security** has a switch for it if you would rather see the name of the song.
 

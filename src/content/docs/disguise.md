@@ -14,7 +14,7 @@ The disguise is applied in **Settings → Security → Calculator Disguise**. On
 
 To unlock Arcanum from the calculator:
 
-1. Type your PIN digits. They appear as the number on the calculator display.
+1. Type your PIN digits. They appear as the number on the calculator display, zeros at the start included.
 2. **Long-press the `=` key for 2 seconds.**
 
 If the PIN is correct, Arcanum navigates to the vault list. Otherwise the calculator simply does nothing — no error message, no indication that a PIN was attempted. This is true whether the PIN was wrong or the vault is temporarily locked after repeated wrong attempts: the two outcomes are visually identical.
